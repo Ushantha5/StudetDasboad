@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudetDasboad04</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div id="header">
+        <h2>Student Info Form</h2>
+    </div>
+
+    <div id="condainer">
+        <form action="" id="form">
+            <label>Full Name:</label><br>
+            <input type="text" id="Name"><br>
+
+            <label>Age:</label><br>
+            <input type="number" id="number"><br>
+
+            <label>Gmail:</label><br>
+            <input type="Gmail" id="Gmail">
+
+            <fieldset>
+                <legend>Gender</legend>
+                <input type="radio" name="radio" id="Gender">
+                <lable>Male</lable><br>
+
+                <input type="radio" name="radio" id="Female">
+                <lable id="Female1">Female</lable>
+            </fieldset>
+
+            <fieldset>
+                <legend>Subjects</legend>
+                <input type="checkbox" name="checkbox" id="Math">
+                <label>Math</label><br>
+
+                <input type="checkbox" name="checkbox" id="Science">
+                <label>Science</label><br>
+
+                <input type="checkbox" name="checkbox" id="English">
+                <label>English</label>
+            </fieldset>
+
+            <div id="btn">
+                <button type="submit" id="click" onclick="displayData(event)">Submit</button>
+                <button class="Clear">Clear</button>
+            </div>
+        </form>
+    </div>
+    <div id="output">
+        <output id="output"></output>
+    </div>
+    <footer id="footer">
+        <h2 id="H2">Weekend Task - JS Basics </h2>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,41 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    justify-content: center;
+}
+
+#Heading {
+    background-color: blue;
+    color: antiquewhite;
+    padding: 0cap;
+
+
+}
+
+#form {
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+#output {
+    background-color: rgb(226, 226, 216);
+    border: solid 20px rgb(221, 165, 165);
+    margin-top: 700px;
+    width: 100%;
+}
+
+#Footer {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+
+
+
+
+}

@@ -1,0 +1,162 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    justify-content: center;
+
+}
+
+#backrounbad {
+    background-color: aliceblue;
+}
+
+#header {
+    background-color: rgb(53, 65, 146);
+    height: 10px;
+    padding: 90px;
+    font-size: xxx-large;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: whitesmoke;
+    margin: 20px;
+}
+
+#Main {
+    color: rgb(204, 204, 204);
+    color: black;
+    border: black solid;
+    height: 1300px;
+    width: 1000px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 400px;
+    border-radius: 30px 70px;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: -5px 5px 5px 5px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.75);
+    margin-bottom: 280px;
+}
+
+#FormA {
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    padding: 40px;
+    font-family: fantasy;
+    font-weight: bold;
+}
+
+#FormB {
+    align-items: center;
+    justify-content: center;
+    margin: 60px;
+    padding: 40px;
+    font-family: fantasy;
+    font-weight: bold;
+    border: solid 1px;
+
+}
+
+#FormC {
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+    padding: 40px;
+    font-family: fantasy;
+    font-weight: bold;
+}
+
+#label1 {
+    font-size: xx-large;
+}
+
+#label2 {
+    font-size: xx-large;
+}
+
+#label3 {
+    font-size: xx-large;
+}
+
+#input1 {
+    font-size: xx-large;
+    height: 80px;
+    width: 900px;
+}
+
+#input2 {
+    font-size: xx-large;
+    height: 80px;
+    width: 900px;
+}
+
+#input3 {
+    font-size: xx-large;
+    height: 80px;
+    width: 900px;
+}
+
+#input4 {
+    font-size: xx-large;
+    height: 170px;
+    width: 900px;
+    font-weight: bold;
+
+}
+
+#input5 {
+    font-size: xx-large;
+    height: 170px;
+    width: 900px;
+    font-weight: bold;
+
+}
+
+#Clear {
+    border-radius: 5px;
+    color: rgb(251, 252, 253);
+    background-color: rgb(53, 65, 146);
+    margin-left: 40px;
+    padding: 10px;
+    box-shadow: -5px 5px 5px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: -5px 1rgb(1, 13, 24)0px 5px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 5px 0px rgba(0, 0, 0, 0.75);
+
+}
+
+#submit {
+    background-color: rgb(53, 65, 146);
+    padding: 10px;
+    border-radius: px;
+    color: rgb(251, 252, 253);
+    box-shadow: 20px black;
+    margin: 50px;
+    margin-left: 90px;
+    box-shadow: 10px 5px 5px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: -5px 5px 5px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+    width: 100px;
+}
+
+#Fooder {
+    background-color: rgb(53, 65, 146);
+    height: 10px;
+    padding: 90px;
+    font-size: xxx-large;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: whitesmoke;
+    margin: 20px;
+    text-align: center;
+
+
+}
+
+#output {
+    background-color: rgb(247, 243, 237);
+    border: solid 1px rgb(14, 13, 13);
+    width: 180%;
+    height: 50px;
+
+}

@@ -1,0 +1,111 @@
+* {
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    background-color: rgb(53, 65, 146);
+    padding: 50px;
+    text-align: center;
+    color: white;
+
+}
+
+#condainer {
+    background-color: white;
+    padding: 30px;
+    margin: 50px 200px;
+    width: 400px;
+    height: 510px;
+    box-shadow: 3px 4px 30px -5px rgba(178, 34, 20, 1);
+    -webkit-box-shadow: -3px 4px 30px -5px rgba(15, 304, 22, 100);
+    -moz-box-shadow: -3px 4px 30px -5px rgba(138, 384, 22, 7);
+
+}
+
+#form {
+    background-color: white;
+    color: black;
+    font-family: serif;
+}
+
+#Name {
+    width: 400px;
+    height: 30px;
+    margin: 09px 0px 10px;
+
+}
+
+#number {
+    margin: 09px 0px 10px;
+    width: 400px;
+    height: 30px;
+}
+
+#Gmail {
+    margin: 09px 0px 10px;
+    width: 400px;
+    height: 30px;
+}
+
+#Gender {
+    margin: 4px 0px 20px 10px;
+}
+
+#Female {
+    margin: 4px 0px 20px 10px;
+}
+
+#Math {
+    margin: 4px 0px 20px 10px;
+}
+
+#Science {
+    margin: 4px 0px 20px 10px;
+}
+
+#English {
+    margin: 4px 0px 20px 10px;
+
+}
+
+#btn {
+    margin: 24px 0px 20px 0px;
+}
+
+#click {
+    background-color: rgb(53, 65, 146);
+    color: white;
+    padding: 8px;
+    width: 80px;
+}
+
+.Clear {
+    background-color: rgb(53, 65, 146);
+    color: white;
+    padding: 8px 0px;
+    width: 80px;
+    margin-left: 20px;
+}
+
+#output {
+
+    border: solid 22px white;
+    box-shadow: 0px 1px 1px 3px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#footer {
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    background-color: rgb(53, 65, 146);
+    padding: 50px;
+    text-align: center;
+    color: white;
+}
